@@ -1,0 +1,20 @@
+{
+  "courses": {
+    "CS101": {
+      "folder_name": "CS 101",
+      "aliases": ["CS101", "CS 101"]
+    },
+    "CS202": {
+      "folder_name": "CS 202",
+      "aliases": ["CS202", "CS 202"]
+    }
+  },
+
+  "subfolders": {
+    "Slides": ["slide", "slides", "lecture", "week"],
+    "Assignments": ["assignment", "lab", "tutorial", "hw"]
+  }
+}
+
+
+

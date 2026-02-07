@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+file_organizer.log
+inbox/*
+Courses/*
+General/*
+
